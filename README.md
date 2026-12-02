@@ -28,6 +28,31 @@
 
 ---
 
+## 📌 Featured Projects
+
+🌐 **Portfolio:** [portfolio-moudjib16.vercel.app](https://portfolio-moudjib16.vercel.app/) ([source](https://github.com/Moudjib16/portfolio-next))
+
+**Security &amp; Networking**
+
+- [**BitTorrent-client-Go**](https://github.com/Moudjib16/BitTorrent-client-Go): a minimal command-line BitTorrent client in Go, with parallel piece downloads, SHA-1 checks and live progress
+- [**PicoCTF-Writeups**](https://github.com/Moudjib16/PicoCTF-Writeups): step-by-step picoCTF writeups covering the reasoning, tools and takeaways behind each challenge
+- [**Blockchain-js**](https://github.com/Moudjib16/Blockchain-js): a minimal peer-to-peer blockchain in Node.js with WebSocket node syncing and longest-chain consensus
+
+**Machine Learning**
+
+- [**chest-xray-pneumonia-cv**](https://github.com/Moudjib16/chest-xray-pneumonia-cv): ResNet18 pneumonia classifier with patient-aware splits, Grad-CAM explanations and a Streamlit demo (test ROC-AUC 0.968)
+- [**Heart-Disease-Prediction**](https://github.com/Moudjib16/Heart-Disease-Prediction): Scikit-Learn/XGBoost models with SHAP explainability and MLflow tracking · [live demo](https://heart-disease-prediction-k4mpjl9fct4svfm5ggrpwb.streamlit.app/)
+- [**packet-router-rl**](https://github.com/Moudjib16/packet-router-rl): a network-defense routing game in pygame and a MaskablePPO agent trained to play it, compared against a rule-based agent
+
+**Web Development**
+
+- [**hospital-labour-portal**](https://github.com/Moudjib16/hospital-labour-portal): operative report portal for a hospital's Obstetrics &amp; Gynecology department, built with Next.js, Prisma and PostgreSQL · [demo](https://hospital-labour-portal.vercel.app)
+- [**fi-tri9i**](https://github.com/Moudjib16/fi-tri9i): Algerian carpooling web app (Express, EJS, MongoDB) where drivers publish trips and passengers book seats
+- [**Maze-Solver**](https://github.com/Moudjib16/Maze-Solver): pathfinding playground that races six maze-solving algorithms on the same labyrinth · [live demo](https://ai-assignment-new.vercel.app/)
+- [**Brain-Rot-Tracker**](https://github.com/Moudjib16/Brain-Rot-Tracker): cross-browser extension that tracks time spent on YouTube Shorts, TikTok and Instagram Reels
+
+---
+
 ## 🛠️ Tech Stack &amp; Domains
 
 **Artificial Intelligence &amp; Data Science**
