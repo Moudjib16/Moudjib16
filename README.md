@@ -1,156 +1,112 @@
-<h1 align="center">👋 Hi, I'm Abdelmoudjib</h1>
-
-<h3 align="center">AI &amp; Data Science · Security &amp; Networking · Web Development</h3>
+<h1 align="center">Abdelmoudjib Zerrougue</h1>
 
 <p align="center">
-  Final-year engineering student at <b>ESTIN</b>, studying <b>AI &amp; Data Science</b>.<br>
-  Most of my time goes into training models, building web apps, and breaking (then fixing) networks in my homelab.
+  <strong>Security-Minded Systems &amp; Full-Stack Engineer</strong><br>
+  Final-year AI &amp; Data Science engineering student (Diplôme d'Ingénieur) at <strong>ESTIN</strong>, Algeria (graduating 2027).<br>
+  I harden network infrastructure, ship production web &amp; Android software, and build leak-free ML systems.
 </p>
 
 <p align="center">
-  📍 Constantine, Algeria · Open to internships and interesting collaborations
+  📍 Constantine, Algeria · Open to <strong>Security / Infrastructure, Systems, and Full-Stack Engineering</strong> roles (2027) &amp; technical collaborations
 </p>
 
 <p align="center">
-  <a href="https://github.com/Moudjib16"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/abdelmoudjib-zerrougue-56a1aa260/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:zerrouguemoudjib@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://portfolio-moudjib16.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/Moudjib16/portfolio-next"><img src="https://img.shields.io/badge/Portfolio_Source-24292F?style=flat-square&logo=github&logoColor=white" alt="Portfolio Source" /></a>
+  <a href="https://www.linkedin.com/in/abdelmoudjib-zerrougue-56a1aa260/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:zerrouguemoudjib@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <a href="https://committers.top/algeria"><img src="https://user-badge.committers.top/algeria/Moudjib16.svg" alt="Algeria GitHub commits rank" /></a>
 </p>
 
 ---
 
-### 🚀 About Me
+## About & Experience
 
-- 🤖 I build ML models and try to get them out of the notebook: explainable tabular models, medical imaging with Grad-CAM, and RAG chatbots
-- 🔐 On the security side I set up firewalls and IDS/IPS (pfSense, Suricata), deal with TLS and Linux hardening, and do CTFs when I get the chance
-- 💻 I also do web development, mostly Next.js, React and Node with PostgreSQL or MongoDB behind it
-- 📚 Right now I'm learning more about cloud security, MLOps and how bigger systems are designed
+- **Security-first engineering:** I deploy firewalls, IDS/IPS, and TLS reverse proxies, validate controls with active probing, and build software with strict access boundaries and offline-first defaults.
+- **End-to-end delivery:** Across internships and personal projects, I have taken systems from bare Linux servers and database schemas to intranet web apps, multi-module Android releases, and audited ML pipelines.
 
----
+**Internships**
 
-## 📌 Featured Projects
-
-🌐 **Portfolio:** [portfolio-moudjib16.vercel.app](https://portfolio-moudjib16.vercel.app/) ([source](https://github.com/Moudjib16/portfolio-next))
-
-**Security &amp; Networking**
-
-- [**BitTorrent-client-Go**](https://github.com/Moudjib16/BitTorrent-client-Go): a minimal command-line BitTorrent client in Go, with parallel piece downloads, SHA-1 checks and live progress
-- [**PicoCTF-Writeups**](https://github.com/Moudjib16/PicoCTF-Writeups): step-by-step picoCTF writeups covering the reasoning, tools and takeaways behind each challenge
-- [**Blockchain-js**](https://github.com/Moudjib16/Blockchain-js): a minimal peer-to-peer blockchain in Node.js with WebSocket node syncing and longest-chain consensus
-
-**Machine Learning**
-
-- [**chest-xray-pneumonia-cv**](https://github.com/Moudjib16/chest-xray-pneumonia-cv): ResNet18 pneumonia classifier with patient-aware splits, Grad-CAM explanations and a Streamlit demo (test ROC-AUC 0.968)
-- [**Heart-Disease-Prediction**](https://github.com/Moudjib16/Heart-Disease-Prediction): Scikit-Learn/XGBoost models with SHAP explainability and MLflow tracking · [live demo](https://heart-disease-prediction-k4mpjl9fct4svfm5ggrpwb.streamlit.app/)
-- [**packet-router-rl**](https://github.com/Moudjib16/packet-router-rl): a network-defense routing game in pygame and a MaskablePPO agent trained to play it, compared against a rule-based agent
-
-**Web Development**
-
-- [**hospital-labour-portal**](https://github.com/Moudjib16/hospital-labour-portal): operative report portal for a hospital's Obstetrics &amp; Gynecology department, built with Next.js, Prisma and PostgreSQL · [demo](https://hospital-labour-portal.vercel.app)
-- [**fi-tri9i**](https://github.com/Moudjib16/fi-tri9i): Algerian carpooling web app (Express, EJS, MongoDB) where drivers publish trips and passengers book seats
-- [**Maze-Solver**](https://github.com/Moudjib16/Maze-Solver): pathfinding playground that races six maze-solving algorithms on the same labyrinth · [live demo](https://ai-assignment-new.vercel.app/)
-- [**Brain-Rot-Tracker**](https://github.com/Moudjib16/Brain-Rot-Tracker): cross-browser extension that tracks time spent on YouTube Shorts, TikTok and Instagram Reels
+- **Software Engineering Intern** — *EHS Mother & Child Hospital of Sidi Mabrouk* (Aug–Sep 2026): Built and deployed the Obstetrics & Gynecology operative-report portal now in active use on the hospital intranet (RBAC, bcrypt/JWT sessions, PDF printing, French full-text search).
+- **IT Infrastructure Intern** — *University of Constantine 3 (DSI)* (Jun–Jul 2026): Deployed a pfSense 2.7 UTM stack (pfBlockerNG, Suricata IDS/IPS, Squid TLS proxy, ntopng) verified with `nmap`, hosted Odoo behind Nginx with Let's Encrypt TLS, and planned the campus IP-camera VLAN rollout.
+- **Network Operations Intern** — *Algérie Télécom* (Aug 2025): Configured access network equipment and assisted with subscriber connection-quality diagnostics.
 
 ---
 
-## 🛠️ Tech Stack &amp; Domains
+## Featured Projects
 
-**Artificial Intelligence &amp; Data Science**
+### Security & Systems
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
-</p>
+| Project | Overview & Proof | Stack |
+| :--- | :--- | :--- |
+| [**BitTorrent-client-Go**](https://github.com/Moudjib16/BitTorrent-client-Go) | BitTorrent v1 CLI client with pipelined downloads, SHA-1 piece verification, path-traversal guards, and **29 offline tests** (fake peer & tracker) | `Go` · `TCP` · `SHA-1` · `Bencode` |
+| [**PicoCTF-Writeups**](https://github.com/Moudjib16/PicoCTF-Writeups) | **55 CTF write-ups** across 5 categories (General Skills, AI Foundations, Crypto, Web, Forensics) with a GitHub Actions auto-updated progress table | `Linux` · `Bash` · `Python` · `GitHub Actions` |
+| [**blockchain-js**](https://github.com/Moudjib16/blockchain-js) | Minimal P2P blockchain node with WebSocket peer syncing and longest-chain consensus | `Node.js` · `JavaScript` · `WebSocket` |
 
-**Full-Stack Web Development**
+### Full-Stack Web & Mobile
 
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-</p>
+| Project | Overview & Proof | Stack |
+| :--- | :--- | :--- |
+| [**hospital-labour-portal**](https://github.com/Moudjib16/hospital-labour-portal) · [demo](https://hospital-labour-portal.vercel.app) | Operative-report portal in active hospital intranet use; RBAC, PDF export, and accent-tolerant French `tsvector` search | `Next.js 16` · `Prisma 7` · `PostgreSQL` · `Auth.js v5` |
+| [**sahl**](https://github.com/Moudjib16/sahl) · [v1.4.0](https://github.com/Moudjib16/sahl/releases/latest) | Offline-first Android app bundling 10 tools across **10 isolated Gradle feature modules**, **332 unit tests**, and a zero-`INTERNET` F-Droid flavor | `Kotlin` · `Jetpack Compose` · `Hilt` · `Room` |
 
-**Databases &amp; Backend Architecture**
+*Also built:* [**fi-tri9i**](https://github.com/Moudjib16/fi-tri9i) (Algerian intercity carpooling · Express, MongoDB, Docker) · [**Maze-Solver**](https://github.com/Moudjib16/Maze-Solver) (6 pathfinding algorithms in React · [demo](https://ai-assignment-new.vercel.app/)) · [**Brain-Rot-Tracker**](https://github.com/Moudjib16/Brain-Rot-Tracker) (Manifest V3 extension for Chrome & Firefox)
 
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" alt="Qdrant" />
-</p>
+### Machine Learning & RL
 
-**Security, Networking &amp; DevOps**
-
-<p>
-  <img src="https://img.shields.io/badge/pfSense-000000?style=for-the-badge&logo=pfsense&logoColor=white" alt="pfSense" />
-  <img src="https://img.shields.io/badge/Suricata-EF7F1A?style=for-the-badge" alt="Suricata" />
-  <img src="https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="NGINX" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white" alt="Arch Linux" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
-**Other Languages**
-
-<p>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-</p>
+| Project | Overview & Proof | Stack |
+| :--- | :--- | :--- |
+| [**packet-router-rl**](https://github.com/Moudjib16/packet-router-rl) | Network-defense routing game & MaskablePPO agent achieving a **95.8% win rate** across 500 unseen seeds (vs. 34.4% rule-based) and blocking **98.5%** of DDoS packets | `Python` · `PyTorch` · `MaskablePPO` · `pygame` |
+| [**chest-xray-pneumonia-cv**](https://github.com/Moudjib16/chest-xray-pneumonia-cv) | ResNet18 classifier rebuilt with MD5, patient-ID & pHash leak-free splits, Grad-CAM heatmaps & Streamlit review app (**0.968 ROC-AUC**, **98.97% sensitivity**) | `PyTorch` · `OpenCV` · `Grad-CAM` · `Streamlit` |
+| [**Heart-Disease-Prediction**](https://github.com/Moudjib16/Heart-Disease-Prediction) · [demo](https://heart-disease-prediction-k4mpjl9fct4svfm5ggrpwb.streamlit.app/) | Clinical risk pipeline with per-patient SHAP explanations, MLflow tracking & Docker (**0.907 ROC-AUC**, **0.951 recall** on 184 held-out patients) | `XGBoost` · `Scikit-Learn` · `SHAP` · `MLflow` · `Docker` |
 
 ---
 
-## 🎮 Beyond the Code
+## Technical Stack
 
-When I'm not coding or studying, I'm probably:
-
-- 🛠️ Building or upgrading PCs, and messing with hardware in general
-- 🐧 Ricing my Arch setup (it's never finished)
-- 🌐 Running homelab experiments and modding old consoles
-- 🚩 Doing CTFs: I write up the PicoCTF challenges I solve, and I played NexTrace CTF 2025
-- 🎮 Gaming
+| Domain | Tools & Technologies |
+| :--- | :--- |
+| **Security, Networking & Infra** | `pfSense` · `Suricata` · `Squid` · `pfBlockerNG` · `ntopng` · `nmap` · `Nginx` · `Let's Encrypt` · `Docker` · `GitHub Actions` · `Arch Linux` · `Ubuntu Server` · `Bash` · `Git` |
+| **Full-Stack & Mobile** | `Next.js` · `React` · `Node.js` · `Express` · `Tailwind CSS` · `Auth.js` · `Zod` · `Kotlin` · `Jetpack Compose` · `Android` · `Hilt` · `Gradle` |
+| **Databases** | `PostgreSQL` · `Prisma` · `MongoDB` · `SQLite / Room` |
+| **ML & Data** | `PyTorch` · `scikit-learn` · `XGBoost` · `SHAP` · `OpenCV` · `Pandas` · `NumPy` · `MLflow` · `Streamlit` |
+| **Languages** | `Go` · `Python` · `TypeScript` · `JavaScript` · `Kotlin` · `SQL` · `C` · `C++` · `Java` |
 
 ---
 
-## 📈 GitHub at a Glance
+## Beyond the Code
+
+- **Hardware & Builds:** PC hardware repairs & custom builds.
+- **Arch Linux:** Daily-driving and ricing Arch Linux (window managers, terminal workflows, utility scripts).
+- **Homelab & Consoles:** Running homelab experiments and tinkering with older console hardware (custom dashboards, homebrew, NAND backups).
+- **CTFs:** Writing up [picoCTF](https://github.com/Moudjib16/PicoCTF-Writeups) challenges and competing (**NexTrace CTF 2025** — PWN, reverse engineering, Linux).
+- **Gaming:** Shooters, esports, story-driven indies, Soulsborne titles, and tight platformers.
+- **Football & Chess:** Five-a-side football away from the desk, and regular chess.
+
+---
+
+## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Moudjib16&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=github_dark&v=2" alt="GitHub stats" height="165" />
-  <img src="https://streak-stats.demolab.com?user=Moudjib16&hide_border=true&theme=github-dark&v=2" alt="GitHub streak" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Moudjib16&theme=github_dark&v=2" alt="Profile summary" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Moudjib16&show_icons=true&hide_border=true&count_private=true&theme=github_dark&bg_color=00000000" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Moudjib16&show_icons=true&hide_border=true&count_private=true&theme=default&bg_color=00000000" />
+    <img alt="GitHub stats" height="165" src="https://github-stats-extended.vercel.app/api?username=Moudjib16&show_icons=true&hide_border=true&count_private=true&theme=default&bg_color=00000000" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Moudjib16&hide_border=true&theme=github_dark&background=00000000&v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Moudjib16&hide_border=true&theme=default&background=00000000&v=2" />
+    <img alt="GitHub streak" height="165" src="https://streak-stats.demolab.com?user=Moudjib16&hide_border=true&theme=default&background=00000000&v=2" />
+  </picture>
 </p>
 
 ---
 
-## 📫 Let's Connect
+## Let's Connect
 
 <p align="center">
-  If you're working on something in ML, security or web and want another pair of hands, or just want to talk tech, feel free to reach out.
-</p>
-
-<p align="center">
-  <a href="https://github.com/Moudjib16"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/abdelmoudjib-zerrougue-56a1aa260/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:zerrouguemoudjib@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  Building in security, infrastructure, systems, or full-stack engineering—or just want to talk tech? Reach out on <a href="https://www.linkedin.com/in/abdelmoudjib-zerrougue-56a1aa260/">LinkedIn</a> or email <a href="mailto:zerrouguemoudjib@gmail.com">zerrouguemoudjib@gmail.com</a>.
 </p>
