@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="185" viewBox="0 0 390 185" role="img" aria-label="Moudjib16's GitHub Stats">
+  <style>
+    .title { font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #0969da; }
+    .label { font: 400 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #656d76; }
+    .value { font: 600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; }
+  </style>
+  <rect x="0.5" y="0.5" width="389" height="184" rx="8" fill="none" stroke="#d0d7de" />
+  <text x="24" y="32" class="title">Moudjib16's GitHub Stats</text>
+  
+    <g transform="translate(24, 58)">
+      <text x="0" y="0" class="label">Total Stars Earned</text>
+      <text x="342" y="0" text-anchor="end" class="value">63</text>
+    </g>
+    <g transform="translate(24, 82)">
+      <text x="0" y="0" class="label">Commits (Last Year)</text>
+      <text x="342" y="0" text-anchor="end" class="value">1,266</text>
+    </g>
+    <g transform="translate(24, 106)">
+      <text x="0" y="0" class="label">Total PRs</text>
+      <text x="342" y="0" text-anchor="end" class="value">37</text>
+    </g>
+    <g transform="translate(24, 130)">
+      <text x="0" y="0" class="label">Total Issues</text>
+      <text x="342" y="0" text-anchor="end" class="value">0</text>
+    </g>
+    <g transform="translate(24, 154)">
+      <text x="0" y="0" class="label">Public Repositories</text>
+      <text x="342" y="0" text-anchor="end" class="value">14</text>
+    </g>
+</svg>
