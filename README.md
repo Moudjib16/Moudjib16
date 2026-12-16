@@ -92,14 +92,14 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Moudjib16&show_icons=true&hide_border=true&count_private=true&theme=github_dark&bg_color=00000000" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Moudjib16&show_icons=true&hide_border=true&count_private=true&theme=default&bg_color=00000000" />
-    <img alt="GitHub stats" height="165" src="https://github-stats-extended.vercel.app/api?username=Moudjib16&show_icons=true&hide_border=true&count_private=true&theme=default&bg_color=00000000" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg" />
+    <img alt="GitHub stats" height="165" src="./assets/github-stats-light.svg" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Moudjib16&hide_border=true&theme=github_dark&background=00000000&v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Moudjib16&hide_border=true&theme=default&background=00000000&v=2" />
-    <img alt="GitHub streak" height="165" src="https://streak-stats.demolab.com?user=Moudjib16&hide_border=true&theme=default&background=00000000&v=2" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-streak-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-streak-light.svg" />
+    <img alt="GitHub streak" height="165" src="./assets/github-streak-light.svg" />
   </picture>
 </p>
 
