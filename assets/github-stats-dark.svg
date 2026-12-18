@@ -9,11 +9,11 @@
   
     <g transform="translate(24, 58)">
       <text x="0" y="0" class="label">Total Stars Earned</text>
-      <text x="342" y="0" text-anchor="end" class="value">63</text>
+      <text x="342" y="0" text-anchor="end" class="value">64</text>
     </g>
     <g transform="translate(24, 82)">
       <text x="0" y="0" class="label">Commits (Last Year)</text>
-      <text x="342" y="0" text-anchor="end" class="value">1,272</text>
+      <text x="342" y="0" text-anchor="end" class="value">1,287</text>
     </g>
     <g transform="translate(24, 106)">
       <text x="0" y="0" class="label">Total PRs</text>
