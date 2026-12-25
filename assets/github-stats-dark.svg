@@ -9,22 +9,22 @@
   
     <g transform="translate(24, 58)">
       <text x="0" y="0" class="label">Total Stars Earned</text>
-      <text x="342" y="0" text-anchor="end" class="value">64</text>
+      <text x="342" y="0" text-anchor="end" class="value">67</text>
     </g>
     <g transform="translate(24, 82)">
       <text x="0" y="0" class="label">Commits (Last Year)</text>
-      <text x="342" y="0" text-anchor="end" class="value">1,335</text>
+      <text x="342" y="0" text-anchor="end" class="value">1,283</text>
     </g>
     <g transform="translate(24, 106)">
       <text x="0" y="0" class="label">Total PRs</text>
-      <text x="342" y="0" text-anchor="end" class="value">37</text>
+      <text x="342" y="0" text-anchor="end" class="value">49</text>
     </g>
     <g transform="translate(24, 130)">
       <text x="0" y="0" class="label">Total Issues</text>
-      <text x="342" y="0" text-anchor="end" class="value">0</text>
+      <text x="342" y="0" text-anchor="end" class="value">41</text>
     </g>
     <g transform="translate(24, 154)">
       <text x="0" y="0" class="label">Public Repositories</text>
-      <text x="342" y="0" text-anchor="end" class="value">14</text>
+      <text x="342" y="0" text-anchor="end" class="value">15</text>
     </g>
 </svg>
