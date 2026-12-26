@@ -42,9 +42,9 @@
 
 | Project | Overview & Proof | Stack |
 | :--- | :--- | :--- |
+| [**gcp-posture-scanner**](https://github.com/Moudjib16/gcp-posture-scanner) · [v0.1.0](https://github.com/Moudjib16/gcp-posture-scanner/releases/latest) | Read-only GCP security posture CLI checking **10 baseline rules** across IAM, GCS, VPC firewalls & Audit Logs, offline `httptest` CI, and a free-tier Terraform lab | `Go` · `GCP` · `Terraform` · `IAM` |
 | [**BitTorrent-client-Go**](https://github.com/Moudjib16/BitTorrent-client-Go) | BitTorrent v1 CLI client with pipelined downloads, SHA-1 piece verification, path-traversal guards, and **29 offline tests** (fake peer & tracker) | `Go` · `TCP` · `SHA-1` · `Bencode` |
 | [**PicoCTF-Writeups**](https://github.com/Moudjib16/PicoCTF-Writeups) | **55 CTF write-ups** across 5 categories (General Skills, AI Foundations, Crypto, Web, Forensics) with a GitHub Actions auto-updated progress table | `Linux` · `Bash` · `Python` · `GitHub Actions` |
-| [**blockchain-js**](https://github.com/Moudjib16/blockchain-js) | Minimal P2P blockchain node with WebSocket peer syncing and longest-chain consensus | `Node.js` · `JavaScript` · `WebSocket` |
 
 ### Full-Stack Web & Mobile
 
@@ -59,6 +59,7 @@
 
 | Project | Overview & Proof | Stack |
 | :--- | :--- | :--- |
+| [**netflow-ids-xai**](https://github.com/Moudjib16/netflow-ids-xai) | Leakage-free NetFlow intrusion detection pipeline with temporal + host-grouped splits, **Recall @ 1% / 0.1% FPR** SOC cost analysis, per-alert TreeSHAP HTML/JSON reports, and **16 pytest tests** | `Python` · `XGBoost` · `SHAP` · `scikit-learn` · `Docker` |
 | [**packet-router-rl**](https://github.com/Moudjib16/packet-router-rl) | Network-defense routing game & MaskablePPO agent achieving a **95.8% win rate** across 500 unseen seeds (vs. 34.4% rule-based) and blocking **98.5%** of DDoS packets | `Python` · `PyTorch` · `MaskablePPO` · `pygame` |
 | [**chest-xray-pneumonia-cv**](https://github.com/Moudjib16/chest-xray-pneumonia-cv) | ResNet18 classifier rebuilt with MD5, patient-ID & pHash leak-free splits, Grad-CAM heatmaps & Streamlit review app (**0.968 ROC-AUC**, **98.97% sensitivity**) | `PyTorch` · `OpenCV` · `Grad-CAM` · `Streamlit` |
 | [**Heart-Disease-Prediction**](https://github.com/Moudjib16/Heart-Disease-Prediction) · [demo](https://heart-disease-prediction-k4mpjl9fct4svfm5ggrpwb.streamlit.app/) | Clinical risk pipeline with per-patient SHAP explanations, MLflow tracking & Docker (**0.907 ROC-AUC**, **0.951 recall** on 184 held-out patients) | `XGBoost` · `Scikit-Learn` · `SHAP` · `MLflow` · `Docker` |
@@ -69,7 +70,7 @@
 
 | Domain | Tools & Technologies |
 | :--- | :--- |
-| **Security, Networking & Infra** | `pfSense` · `Suricata` · `Squid` · `pfBlockerNG` · `ntopng` · `nmap` · `Nginx` · `Let's Encrypt` · `Docker` · `GitHub Actions` · `Arch Linux` · `Ubuntu Server` · `Bash` · `Git` |
+| **Security, Networking & Infra** | `pfSense` · `Suricata` · `Squid` · `pfBlockerNG` · `ntopng` · `nmap` · `GCP` · `Terraform` · `Nginx` · `Let's Encrypt` · `Docker` · `GitHub Actions` · `Arch Linux` · `Ubuntu Server` · `Bash` · `Git` |
 | **Full-Stack & Mobile** | `Next.js` · `React` · `Node.js` · `Express` · `Tailwind CSS` · `Auth.js` · `Zod` · `Kotlin` · `Jetpack Compose` · `Android` · `Hilt` · `Gradle` |
 | **Databases** | `PostgreSQL` · `Prisma` · `MongoDB` · `SQLite / Room` |
 | **ML & Data** | `PyTorch` · `scikit-learn` · `XGBoost` · `SHAP` · `OpenCV` · `Pandas` · `NumPy` · `MLflow` · `Streamlit` |
