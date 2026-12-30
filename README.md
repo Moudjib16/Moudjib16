@@ -45,7 +45,7 @@
 | [**raft-kv-k8s**](https://github.com/Moudjib16/raft-kv-k8s) · [v0.1.0](https://github.com/Moudjib16/raft-kv-k8s/releases/latest) | Raft-replicated key-value store in Go with CRC32 WAL, deterministic partition tests, hardened **Kubernetes `StatefulSet` + `NetworkPolicy`**, and **425.7 ms** leader-kill failover (**0** lost writes) | `Go` · `Raft` · `Kubernetes` · `Prometheus` |
 | [**gcp-posture-scanner**](https://github.com/Moudjib16/gcp-posture-scanner) · [v0.1.0](https://github.com/Moudjib16/gcp-posture-scanner/releases/latest) | Read-only GCP security posture CLI checking **10 baseline rules** across IAM, GCS, VPC firewalls & Audit Logs, offline `httptest` CI, and a free-tier Terraform lab | `Go` · `GCP` · `Terraform` · `IAM` |
 | [**BitTorrent-client-Go**](https://github.com/Moudjib16/BitTorrent-client-Go) | BitTorrent v1 CLI client with pipelined downloads, SHA-1 piece verification, path-traversal guards, and **29 offline tests** (fake peer & tracker) | `Go` · `TCP` · `SHA-1` · `Bencode` |
-| [**PicoCTF-Writeups**](https://github.com/Moudjib16/PicoCTF-Writeups) | **55 CTF write-ups** across 5 categories (General Skills, AI Foundations, Crypto, Web, Forensics) with a GitHub Actions auto-updated progress table | `Linux` · `Bash` · `Python` · `GitHub Actions` |
+| [**PicoCTF-Writeups**](https://github.com/Moudjib16/PicoCTF-Writeups) | **56 CTF write-ups** across 5 categories (General Skills, AI Foundations, Crypto, Web, Forensics) with a GitHub Actions auto-updated progress table | `Linux` · `Bash` · `Python` · `GitHub Actions` |
 
 ### Full-Stack Web & Mobile
 
