@@ -9,7 +9,7 @@
   
     <g transform="translate(24, 58)">
       <text x="0" y="0" class="label">Total Stars Earned</text>
-      <text x="342" y="0" text-anchor="end" class="value">74</text>
+      <text x="342" y="0" text-anchor="end" class="value">75</text>
     </g>
     <g transform="translate(24, 82)">
       <text x="0" y="0" class="label">Commits (Last Year)</text>
